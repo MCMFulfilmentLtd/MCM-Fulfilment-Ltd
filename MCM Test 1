@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MCM Fulfilment — Media Fulfilment & Distribution</title>
+  <meta name="description" content="MCM Fulfilment — Experts in vinyl, CD, film and media fulfilment. Pick & pack, storage, packaging, recycling. Based near Wembley, NW London." />
+  <!-- Styles (single-file for easy edit) -->
+  <style>
+    :root{
+      --brand-red:#c31b1b; /* main red - change if you have a specific hex */
+      --brand-red-dark:#8f1515;
+      --bg:#ffffff;
+      --muted:#6b6b6b;
+      --accent:#000000;
+      --card-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      --max-w:1200px;
+      --gap:1.25rem;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; background:var(--bg); color:#111; -webkit-font-smoothing:antialiased; line-height:1.45}
+    a{color:var(--brand-red); text-decoration:none}
+    header{border-bottom:1px solid #eee; background:linear-gradient(90deg, rgba(255,255,255,.95), rgba(255,255,255,.85)); position:sticky; top:0; z-index:60}
+    .container{max-width:var(--max-w); margin:0 auto; padding:1rem}
+    nav{display:flex; align-items:center; justify-content:space-between; gap:1rem}
+    .brand{display:flex; align-items:center; gap:.75rem}
+    .logo{width:46px; height:46px; display:inline-block; background:#111; border-radius:6px; color:#fff; font-weight:700; display:grid; place-items:center}
+    .navlinks{display:flex; gap:1rem; align-items:center}
+    .btn{background:var(--brand-red); color:#fff; padding:.5rem .9rem; border-radius:8px; font-weight:600; border:0; cursor:pointer}
+    main{padding:2rem 1rem}
+    .hero{display:grid; grid-template-columns:1fr; gap:1.5rem; align-items:center; padding:2rem 0}
+    .hero-inner{display:flex; gap:1.5rem; align-items:center; justify-content:space-between; flex-wrap:wrap}
+    .hero h1{font-size:clamp(1.6rem,2.8vw,2.4rem); margin:0}
+    .hero p.lead{color:var(--muted); margin:.6rem 0 1rem}
+    .actions{display:flex; gap:.75rem; flex-wrap:wrap}
+    .card{background:#fff; border-radius:12px; padding:1rem; box-shadow:var(--card-shadow)}
+    .grid{display:grid; gap:var(--gap)}
+    .services{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem}
+    .service h3{margin:.25rem 0 .25rem}
+    .muted{color:var(--muted)}
+    /* Projects/Testimonials/Team layout */
+    .two-col{display:grid; grid-template-columns:1fr 360px; gap:1.25rem}
+    .project-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1rem}
+    .project{padding:.9rem; border-radius:10px; border:1px solid #f0f0f0}
+    .team-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1rem}
+    .team-card{padding:1rem; border-radius:10px; border:1px solid #f0f0f0; text-align:center}
+    .contact-grid{display:grid; grid-template-columns:1fr 420px; gap:1rem}
+    label{display:block; font-weight:600; margin-bottom:.25rem}
+    input[type=text], input[type=email], textarea, select{
+      width:100%; padding:.6rem .8rem; border-radius:8px; border:1px solid #ddd; font-size:0.95rem;
+    }
+    textarea{min-height:120px}
+    .checkbox-row{display:flex; gap:.5rem; flex-wrap:wrap}
+    footer{padding:1.5rem 0; border-top:1px solid #eee; margin-top:2rem; color:var(--muted)}
+    /* small screens */
+    @media (max-width:880px){
+      .two-col, .contact-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header aria-label="Top navigation">
+    <div class="container">
+      <nav>
+        <div class="brand" aria-hidden="true">
+          <!-- Replace with <img src="logo.png" alt="MCM Fulfilment logo" style="height:46px"> -->
+          <div class="logo">MCM</div>
+          <div>
+            <div style="font-weight:700">MCM Fulfilment</div>
+            <div style="font-size:.85rem;color:var(--muted)">Media fulfilment & distribution</div>
+          </div>
+        </div>
+
+        <div class="navlinks" role="navigation" aria-label="Main">
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#team">Team</a>
+          <a href="#contact" class="btn">Contact Us</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero" id="home" aria-labelledby="home-title">
+      <div class="hero-inner">
+        <div style="max-width:720px">
+          <h1 id="home-title">Media fulfilment made simple — from vinyl to film.</h1>
+          <p class="lead">Based in North West London near Wembley Stadium, we provide expert vinyl, CD and film fulfilment plus pick & pack distribution, storage solutions, and sustainable recycling services — with no minimum orders.</p>
+          <div class="actions">
+            <a href="#contact" class="btn">Get a quote</a>
+            <a href="#projects" class="muted" style="align-self:center">See our work →</a>
+          </div>
+        </div>
+
+        <div style="min-width:220px; display:flex; flex-direction:column; gap:.6rem">
+          <div class="card">
+            <strong>Location</strong>
+            <div class="muted" style="margin-top:.5rem">Heart of North West London — right by Wembley Stadium</div>
+          </div>
+          <div class="card">
+            <strong>Contact</strong>
+            <div style="margin-top:.5rem">
+              <div class="muted">Phone: <a href="tel:+442039811066">0203 981 1066</a></div>
+              <div class="muted">Email: <a href="mailto:info@mcmfulfilment.co.uk">info@mcmfulfilment.co.uk</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" aria-labelledby="services-title" style="margin-top:1.25rem">
+      <h2 id="services-title">Our Services</h2>
+      <p class="muted" style="margin:.5rem 0 1rem">We cover everything from single-unit startups to large-scale distribution.</p>
+
+      <div class="services">
+        <div class="card service">
+          <h3>Media Fulfilment</h3>
+          <p class="muted">Experts in vinyl, CD, film & other media fulfilment.</p>
+        </div>
+        <div class="card service">
+          <h3>Pick & Pack Distribution</h3>
+          <p class="muted">Flexible pick & pack for start-ups through enterprise-level fulfilment.</p>
+        </div>
+        <div class="card service">
+          <h3>Storage & Packaging</h3>
+          <p class="muted">Storage solutions with expert packaging and competitive postage rates.</p>
+        </div>
+        <div class="card service">
+          <h3>No Minimums</h3>
+          <p class="muted">We handle low quantities to bulk jobs — no minimums required.</p>
+        </div>
+        <div class="card service">
+          <h3>Recycling & Upcycling</h3>
+          <p class="muted">Experts in plastic recycling — vinyl recycle & upcycle services available.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects + Testimonials (two-col layout) -->
+    <section style="margin-top:1.8rem">
+      <div class="two-col">
+        <div>
+          <h2 id="projects">Projects</h2>
+          <p class="muted">Add projects later — the grid below is populated from an easy-to-edit array in the page script.</p>
+          <div id="projectGrid" class="project-grid" aria-live="polite">
+            <!-- JS will populate -->
+          </div>
+        </div>
+
+        <aside class="card">
+          <h3 id="testimonials">Testimonials</h3>
+          <div id="testimonialArea" style="margin-top:.75rem">
+            <!-- JS will populate a testimonial with navigation -->
+            <div class="muted">No testimonials yet — add them in the script at the bottom when ready.</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" style="margin-top:1.8rem">
+      <h2>Meet the team</h2>
+      <p class="muted">Tell us who you'd like featured and I’ll craft professional bios. For now, use the template cards below.</p>
+      <div id="teamGrid" class="team-grid" aria-live="polite">
+        <!-- JS will populate -->
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" style="margin-top:1.8rem">
+      <h2>Contact Us</h2>
+      <div class="contact-grid">
+        <div class="card">
+          <form id="contactForm" onsubmit="return handleSubmit(event)">
+            <div style="margin-bottom:1rem">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" required placeholder="Your name" />
+            </div>
+            <div style="margin-bottom:1rem">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required placeholder="you@example.com" />
+            </div>
+            <div style="margin-bottom:1rem">
+              <label for="phone">Phone (optional)</label>
+              <input id="phone" name="phone" type="text" placeholder="0203 981 1066" />
+            </div>
+
+            <div style="margin-bottom:1rem">
+              <label>Fulfilment options (tick all that apply)</label>
+              <div class="checkbox-row">
+                <label><input type="checkbox" name="option" value="Vinyl Fulfilment" /> Vinyl Fulfilment</label>
+                <label><input type="checkbox" name="option" value="CD Fulfilment" /> CD Fulfilment</label>
+                <label><input type="checkbox" name="option" value="Film Fulfilment" /> Film Fulfilment</label>
+                <label><input type="checkbox" name="option" value="Pick & Pack" /> Pick & Pack</label>
+                <label><input type="checkbox" name="option" value="Storage" /> Storage</label>
+                <label><input type="checkbox" name="option" value="Recycling/Upcycle" /> Recycling/Upcycle</label>
+              </div>
+            </div>
+
+            <div style="margin-bottom:1rem">
+              <label for="other">Other / Project details</label>
+              <textarea id="other" name="other" placeholder="Tell us anything not covered above"></textarea>
+            </div>
+
+            <div style="display:flex; gap:.5rem; align-items:center">
+              <button class="btn" type="submit">Send enquiry</button>
+              <div class="muted" style="font-size:.9rem">Or call <a href="tel:+442039811066">0203 981 1066</a></div>
+            </div>
+            <div id="formFeedback" style="margin-top:.75rem;color:var(--muted)"></div>
+          </form>
+        </div>
+
+        <aside class="card">
+          <h3>Quick contact</h3>
+          <p class="muted">Phone: <a href="tel:+442039811066">0203 981 1066</a></p>
+          <p class="muted">Email: <a href="mailto:info@mcmfulfilment.co.uk">info@mcmfulfilment.co.uk</a></p>
+
+          <hr style="margin:1rem 0" />
+
+          <h4 style="margin:0 0 .5rem">How submissions arrive</h4>
+          <p class="muted" style="margin:0">This form opens your default email client populated with the enquiry details. If you'd prefer enquiries to POST to a server or third-party service (Formspree, Netlify Forms), I can provide that code too.</p>
+        </aside>
+      </div>
+    </section>
+
+    <footer style="margin-top:2rem">
+      <div class="container" style="display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap">
+        <div>&copy; <span id="year"></span> MCM Fulfilment — All rights reserved.</div>
+        <div class="muted">Based in North West London • <a href="#contact">Contact</a></div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Script: data + interactions -->
+  <script>
+    // ========== Editable data ==========
+    // 1) Projects array - add objects here to show projects on the site
+    const projects = [
+      // Example format:
+      // {title: "Project Name", blurb: "Quick summary", year: 2026, image: null}
+      // Add real projects later; if empty, the UI shows a placeholder.
+    ];
+
+    // 2) Testimonials array - add when available
+    const testimonials = [
+      // { text: "Great job...", author: "Client Name — Company" }
+    ];
+
+    // 3) Team bios - add objects for each team member
+    const team = [
+      // { name: "Jane Doe", role: "Operations Manager", bio: "Short bio here", img: null }
+    ];
+
+    // ========== Populate UI ==========
+    const projectGrid = document.getElementById('projectGrid');
+    const testimonialArea = document.getElementById('testimonialArea');
+    const teamGrid = document.getElementById('teamGrid');
+
+    function renderProjects(){
+      projectGrid.innerHTML = '';
+      if(projects.length === 0){
+        const el = document.createElement('div');
+        el.className = 'project';
+        el.innerHTML = '<strong>No projects yet</strong><div class="muted" style="margin-top:.4rem">Use the script section to add projects when ready. Example: {title:"Album Release", blurb:"1000 vinyl pressings handled", year:2026}</div>';
+        projectGrid.appendChild(el);
+        return;
+      }
+      projects.forEach(p=>{
+        const el = document.createElement('div');
+        el.className='project';
+        el.innerHTML = `<strong>${p.title}</strong><div class="muted" style="margin-top:.4rem">${p.blurb || ''}</div><div style="margin-top:.6rem;font-size:.9rem;color:var(--muted)">${p.year || ''}</div>`;
+        projectGrid.appendChild(el);
+      });
+    }
+
+    function renderTestimonials(){
+      testimonialArea.innerHTML = '';
+      if(testimonials.length === 0){
+        testimonialArea.innerHTML = '<div class="muted">No testimonials yet — add them below in the page script when ready.</div>';
+        return;
+      }
+      // simple carousel
+      let i = 0;
+      const txt = document.createElement('div');
+      const controls = document.createElement('div');
+      txt.style.minHeight = '80px';
+      const show = (idx) => {
+        txt.innerHTML = `<blockquote style="margin:0; font-style:italic">“${testimonials[idx].text}”</blockquote><div style="margin-top:.5rem;font-weight:600">${testimonials[idx].author || ''}</div>`;
+      }
+      show(i);
+      const prev = document.createElement('button'); prev.textContent='◀'; prev.onclick=()=>{ i = (i-1+testimonials.length)%testimonials.length; show(i); };
+      const next = document.createElement('button'); next.textContent='▶'; next.onclick=()=>{ i = (i+1)%testimonials.length; show(i); };
+      controls.style.marginTop = '.6rem';
+      controls.appendChild(prev); controls.appendChild(next);
+      testimonialArea.appendChild(txt);
+      testimonialArea.appendChild(controls);
+    }
+
+    function renderTeam(){
+      teamGrid.innerHTML = '';
+      if(team.length === 0){
+        const el = document.createElement('div');
+        el.className = 'team-card';
+        el.innerHTML = '<strong>No team bios yet</strong><div class="muted" style="margin-top:.4rem">Add team members in the script as: {name:"Name", role:"Role", bio:"Short bio"}.</div>';
+        teamGrid.appendChild(el);
+        return;
+      }
+      team.forEach(member=>{
+        const el = document.createElement('div');
+        el.className = 'team-card';
+        el.innerHTML = `<div style="height:90px; margin-bottom:.6rem; background:#fafafa; border-radius:8px; display:flex; align-items:center; justify-content:center; color:var(--muted)">${member.img ? `<img src="${member.img}" alt="${member.name}" style="max-height:90px;border-radius:6px">` : member.name[0]}</div>
+                        <div style="font-weight:700">${member.name}</div>
+                        <div class="muted" style="font-size:.95rem">${member.role || ''}</div>
+                        <p class="muted" style="margin-top:.6rem">${member.bio || ''}</p>`;
+        teamGrid.appendChild(el);
+      });
+    }
+
+    // Start
+    renderProjects();
+    renderTestimonials();
+    renderTeam();
+
+    // ========== Contact form handler ==========
+    // By default we open the user's mail client with a prefilled subject & body.
+    function handleSubmit(e){
+      e.preventDefault();
+      const form = e.target;
+      const name = encodeURIComponent(form.name.value.trim());
+      const email = encodeURIComponent(form.email.value.trim());
+      const phone = encodeURIComponent(form.phone.value.trim());
+      const other = encodeURIComponent(form.other.value.trim());
+      // collect checked options
+      const options = Array.from(form.querySelectorAll('input[name="option"]:checked')).map(n=>n.value).join(', ');
+      const subject = encodeURIComponent(`Enquiry from ${form.name.value.trim()}`);
+      const bodyLines = [
+        `Name: ${form.name.value}`,
+        `Email: ${form.email.value}`,
+        `Phone: ${form.phone.value}`,
+        `Fulfilment options: ${options}`,
+        `Other / Project details:`,
+        `${form.other.value}`
+      ];
+      const body = encodeURIComponent(bodyLines.join('\n'));
+
+      // mailto - replace with your email
+      const to = 'info@mcmfulfilment.co.uk';
+      // Build mailto link
+      const mailto = `mailto:${to}?subject=${subject}&body=${body}`;
+
+      // Attempt to open user's email client
+      window.location.href = mailto;
+
+      // Provide a visual confirmation (can't guarantee email sent)
+      const fb = document.getElementById('formFeedback');
+      fb.textContent = 'Your email client should open to send this enquiry. If nothing happens, please email info@mcmfulfilment.co.uk directly.';
+      return false;
+    }
+
+    // small helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ========== Instructions for editing ==========
+    // - To add projects/testimonials/team: edit the arrays at the top of this script (projects/testimonials/team).
+    // - To change brand colors: edit :root variables --brand-red and --brand-red-dark.
+    // - To replace logo: swap the logo div with an <img src="your-logo.png" alt="..."> in the header.
+    // - To make the contact form POST to a server: replace the form tag with an action to your endpoint and remove the handleSubmit binding; I can provide that code.
+  </script>
+</body>
+</html>
